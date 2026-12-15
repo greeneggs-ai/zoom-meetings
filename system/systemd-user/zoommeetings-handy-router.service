@@ -1,0 +1,10 @@
+[Unit]
+Description=Handy Ctrl+Shift+Space -> meeting Claude window (local only)
+
+[Service]
+ExecStart=%h/ZoomMeetings/.venv/bin/python %h/ZoomMeetings/tools/handy_router.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

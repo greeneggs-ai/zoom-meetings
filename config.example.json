@@ -1,0 +1,16 @@
+{
+  "host_name": "Me",
+  "project_dir": ".",
+  "signature_html": "",
+  "banner_command": "",
+  "camera_device": "/dev/video0",
+  "virtual_camera_device": "/dev/video10",
+  "microphone_source": "@DEFAULT_SOURCE@",
+  "others_source": "@DEFAULT_SINK@.monitor",
+  "close_apps": [],
+  "microphones": {},
+  "ignore_microphones": [],
+  "speaker_naming": true,
+  "people_dir": "people",
+  "people_model": ""
+}

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Entry point for every meeting trigger: meeting start|brief|record|record-on|record-off|view|preview|comeback|clock|timer|obs|end|status
+here="$(dirname "$(readlink -f "$0")")"
+exec "$here/.venv/bin/python" "$here/tools/meeting.py" "$@"

@@ -1,0 +1,21 @@
+# Private settings, recordings, models and runtime files
+config.json
+.env
+models/
+.venv/
+meetings/
+logs/
+people/
+voice-guide.md
+voice-samples/
+__pycache__/
+*.pyc
+*.mkv
+.*.json
+.*.pid
+.*.tmp
+.clock-camera*.png
+.link-clicked
+.start.lock
+assets/no-camera/
+tools/test-pictures/

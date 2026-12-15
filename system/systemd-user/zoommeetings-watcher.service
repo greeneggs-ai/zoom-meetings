@@ -1,0 +1,13 @@
+[Unit]
+Description=Start/end ZoomMeetings automatically when Zoom joins/leaves a meeting
+After=graphical-session.target pipewire-pulse.service
+
+[Service]
+ExecStart=%h/ZoomMeetings/.venv/bin/python %h/ZoomMeetings/tools/watcher.py
+Restart=on-failure
+# the summary writer is started from here at the end of a meeting; let it finish after this helper exits
+KillMode=process
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

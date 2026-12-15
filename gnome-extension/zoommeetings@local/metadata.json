@@ -1,0 +1,8 @@
+{
+  "uuid": "zoommeetings@local",
+  "name": "ZoomMeetings helper",
+  "description": "ZoomMeetings tools: bring the meeting Claude window to the front, the draggable/scrollable camera box outline, a red pen / yellow highlighter whose ink fades, a draggable/scrollable meeting clock, and a note of what the host copies while a meeting is recorded (D-Bus org.local.ZoomMeetings).",
+  "shell-version": [
+    "50"
+  ]
+}

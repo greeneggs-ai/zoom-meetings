@@ -1,0 +1,15 @@
+[Desktop Entry]
+# ZoomMeetings: the Zoom icon runs start-zoom.sh, so meetings joined from inside Zoom are recorded too.
+# Remove ~/.local/share/applications/Zoom.desktop to go back to the plain Zoom icon.
+Name=Zoom Workplace
+Comment=Zoom Video Conference
+# Replace /PATH/TO with the absolute path to your clone; desktop Exec does not expand %h.
+Exec=/PATH/TO/ZoomMeetings/start-zoom.sh %U
+Icon=Zoom
+Terminal=false
+Type=Application
+Categories=Network;
+StartupWMClass=zoom
+MimeType=x-scheme-handler/zoommtg;x-scheme-handler/zoomus;
+X-KDE-Protocols=zoommtg;zoomus;
+Name[en_US]=Zoom Workplace
