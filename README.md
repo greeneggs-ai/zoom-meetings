@@ -1,5 +1,7 @@
 # Zoom meeting assistant
 
+One click records a Zoom call on your own computer. No bot joins the meeting. When the call ends, Claude drafts a wrap-up email in your voice, and you edit it and send it. The aim is one written record of what was agreed.
+
 Code for [AI meeting notes](https://greeneggs.ai/ai-automation/ai-meeting-notes/) on [greeneggs.ai](https://greeneggs.ai/). Setup, tests and the checksum are on the [install guide](https://greeneggs.ai/ai-automation/zoom-install/).
 
 Click a Zoom link. OBS opens its virtual camera, Zoom joins, and a folder is made in `meetings/`. Recording starts when Zoom joins. The watcher ends the meeting 45 seconds after Zoom leaves; clicking another meeting link resets that wait.
